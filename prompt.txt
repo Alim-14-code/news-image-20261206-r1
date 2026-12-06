@@ -1,0 +1,1 @@
+Build R1 entry for make.fun news-image-20261206: sum up Saturday 6 December 2026 world news in one 1024x1024 image, 40 verified stories, 10 regions, UTC timeline, numbered map, DATE CHECK box, CONFIRMED/REPORTED/CLAIM tags, 3 big lead panels + stat callouts legible at 300px.
