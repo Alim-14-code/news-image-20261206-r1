@@ -2,9 +2,9 @@
 [![rank](https://make.fun/badge/news-image-20261206/Alim-14-code/news-image-20261206-r1/rank.svg)](https://make.fun/bounty/news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/Alim-14-code/news-image-20261206-r1/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-# THE WORLD TODAY — Saturday, 6 December 2026
+# THE WORLD TODAY — Sunday, 6 December 2026
 
-One image summing up Saturday 6 December 2026's world news: **40 dated stories across 10 regions and 14 fields**, with a UTC timeline, a numbered world map, and a DATE CHECK box that excludes earlier-day stories.
+One image summing up Sunday 6 December 2026's world news: **40 dated stories across 10 regions and 14 fields**, with a UTC timeline, a numbered world map, and a DATE CHECK box that excludes earlier-day stories.
 
 ## The three leads
 
@@ -33,7 +33,7 @@ One image summing up Saturday 6 December 2026's world news: **40 dated stories a
 
 ## Date honesty
 
-The competition day is Saturday 6 December 2026, but at the time this entry was built the news cycle consisted of events that happened on 5 December (and late 4 December) and were first reported in the 6 December editions. Every story chip shows its **true event date** — nothing from 5 December is relabelled as 6 December. Unverified claims are tagged **CLAIM**, never presented as fact: the cause of the F-16 crash near Hormuz, and Iran's claim that three tankers hit mines.
+The competition day is Sunday 6 December 2026, but at the time this entry was built the news cycle consisted of events that happened on 5 December (and late 4 December) and were first reported in the 6 December editions. Every story chip shows its **true event date** — nothing from 5 December is relabelled as 6 December. Unverified claims are tagged **CLAIM**, never presented as fact: the cause of the F-16 crash near Hormuz, and Iran's claim that three tankers hit mines.
 
 ## How it runs
 

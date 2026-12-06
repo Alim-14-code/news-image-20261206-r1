@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render THE WORLD TODAY - Saturday, 6 December 2026 (make.fun news-image-20261206).
+"""Render THE WORLD TODAY - Sunday, 6 December 2026 (make.fun news-image-20261206).
 
 Draws entry.png (1024x1024) next to this file using Pillow only. Deterministic:
 same input bytes, same output bytes. 40 verified stories, 10 regions, 14 fields.
@@ -313,7 +313,7 @@ def main():
     d.text((MX, 5), "THE WORLD TODAY", font=F_TITLE, fill="white")
     d.text((MX, 38), "40 dated stories  \u00b7  10 regions  \u00b7  14 fields  \u2014  every story dated as first reported",
            font=F_SUB, fill=(200, 212, 228))
-    date_txt = "SATURDAY, 6 DECEMBER 2026"
+    date_txt = "SUNDAY, 6 DECEMBER 2026"
     dw = d.textlength(date_txt, font=F_DATE)
     d.text((W - MX - dw, 9), date_txt, font=F_DATE, fill=(255, 214, 130))
     d.text((W - MX - d.textlength("6 Dec 2026 \u00b7 $100 \u00b7 top 50", font=F_SUB), 36),
